@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shravani Kadam — UI/UX Designer (Figma) · Mobile, Web & SaaS</title>
-<meta name="description" content="Early-career UI/UX designer in Navi Mumbai, India. Mobile apps, websites and SaaS dashboards in Figma, with design systems and clickable prototypes.">
-<meta property="og:title" content="Shravani Kadam — UI/UX Designer">
-<meta property="og:description" content="Case studies: Dispatchr, Lumen Skin and MedMinder. Mobile, web and SaaS UI in Figma.">
+<title>Shravani Kadam — AI & Data Science Engineer · UI/UX Designer</title>
+<meta name="description" content="AI & data science engineer and UI/UX designer in Navi Mumbai, India. Live projects: RAG assistant, multi-agent automation, churn & lifetime value, demand forecasting, and a medical image classifier with uncertainty. Plus Figma case studies.">
+<meta property="og:title" content="Shravani Kadam — AI & Data Science Engineer · UI/UX Designer">
+<meta property="og:description" content="5 live AI & data science projects (Askwise, AgentDesk, churn & CLV, demand forecasting, skin lesion classifier) and 3 UI/UX case studies.">
 <meta property="og:image" content="https://shravani187.github.io/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -55,13 +55,13 @@ footer{padding:40px 0 56px;color:var(--mut);font-size:14px;border-top:1px solid 
 <body>
 <div class="wrap">
 <header><a class="logo" href="#">Shravani Kadam</a>
-<nav><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<nav><a href="#ai">AI &amp; data</a><a href="#work">Design</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
 <div class="hero">
-<div class="eyebrow">UI/UX Designer · Figma · Navi Mumbai, India</div>
-<h1>Clear, accessible interfaces for apps, websites and SaaS.</h1>
-<p class="lead">I'm an early-career UI/UX designer. I design mobile app screens, landing pages, website UI and SaaS dashboards in Figma — with organised files, variables-based design systems and clickable prototypes that developers can build from.</p>
-<div class="cta"><a class="btn" href="#work">See case studies</a><a class="btn alt" href="https://contra.com/shravani_kadam_mbvlhi2l" rel="noopener">Hire me on Contra</a></div>
+<div class="eyebrow">AI &amp; Data Science Engineer · UI/UX Designer · Navi Mumbai, India</div>
+<h1>AI and data products, designed to be understood.</h1>
+<p class="lead">I'm an early-career UI/UX designer and developer. I design mobile apps, websites and SaaS dashboards in Figma, and I build working AI and data science products: RAG assistants, multi-agent automations, MCP servers, fine-tuned models, forecasting and machine-learning models with honest evaluation, deployed with tested FastAPI backends and dashboards.</p>
+<div class="cta"><a class="btn" href="#ai">See projects</a><a class="btn alt" href="https://contra.com/shravani_kadam_mbvlhi2l" rel="noopener">Hire me on Contra</a></div>
 </div>
 
 <section id="intro-video">
@@ -70,8 +70,45 @@ footer{padding:40px 0 56px;color:var(--mut);font-size:14px;border-top:1px solid 
 <source src="video/intro.mp4" type="video/mp4"></video>
 </section>
 
+<section id="ai">
+<h2>AI &amp; data science projects</h2>
+<p class="sub">Five working, deployed projects with tests and source code. Personal portfolio projects built with AI assistance. The AI apps use fictional demo businesses; the data science projects use real public datasets, and every result shown is measured on held-out data. Free hosting sleeps when idle, so the first load can take up to a minute.</p>
+<div class="projects">
+
+<article class="proj"><img src="img/askwise.jpg" alt="Askwise landing page with a 3D knowledge orb and a cited chat answer" loading="lazy" width="1280" height="769">
+<div class="body"><div class="eyebrow">Agentic RAG · Full-stack · 2026</div><h3>Askwise — AI knowledge assistant</h3>
+<p>Small businesses upload their documents; the assistant answers customers with a cited source for every fact, checks its own answers, remembers the conversation and books appointments through tool calls.</p>
+<div class="tags"><span class="tag">LangGraph</span><span class="tag">RAG + vector DB</span><span class="tag">FastAPI</span><span class="tag">Three.js</span><span class="tag">140 backend tests · 26/26 live browser checks</span></div>
+<div class="links"><a href="https://askwise-ai-knowledge-assistant.onrender.com">Live demo</a><a href="https://github.com/Shravani187/askwise-ai-knowledge-assistant">Code</a><a href="https://github.com/Shravani187/askwise-ai-knowledge-assistant/blob/main/docs/CASE-STUDY.md">Case study</a></div></div></article>
+
+<article class="proj"><img src="img/agentdesk.jpg" alt="AgentDesk dashboard with an animated multi-agent pipeline" loading="lazy" width="1280" height="769">
+<div class="body"><div class="eyebrow">Multi-agent · MCP · Fine-tuning · 2026</div><h3>AgentDesk — lead-to-proposal automation</h3>
+<p>Four AI agents triage each enquiry, research the client, draft a priced proposal and review it. You approve; follow-ups send automatically. Also an MCP server, with a LoRA fine-tuned triage model.</p>
+<div class="tags"><span class="tag">Multi-agent</span><span class="tag">MCP server</span><span class="tag">LoRA fine-tune</span><span class="tag">Workflow automation</span><span class="tag">GSAP</span></div>
+<div class="links"><a href="https://agentdesk-multi-agent-automation.onrender.com">Live demo</a><a href="https://github.com/Shravani187/agentdesk-multi-agent-automation">Code</a><a href="https://github.com/Shravani187/agentdesk-multi-agent-automation/blob/main/docs/CASE-STUDY.md">Case study</a></div></div></article>
+
+<article class="proj"><img src="img/churn.jpg" alt="Customer retention dashboard with revenue, customers and a monthly revenue chart" loading="lazy" width="1280" height="769">
+<div class="body"><div class="eyebrow">Data science · Survival analysis · A/B testing · 2026</div><h3>Customer churn, lifetime value &amp; A/B testing</h3>
+<p>Who will stop buying, and what is each customer worth? On ~95k real Olist e-commerce customers: probabilistic CLV models (BG/NBD, Gamma-Gamma), survival analysis, an explained churn model, and a rigorous A/B test framework with power analysis and CUPED.</p>
+<div class="tags"><span class="tag">Python · SQL (DuckDB)</span><span class="tag">BG/NBD + Gamma-Gamma</span><span class="tag">Cox survival</span><span class="tag">XGBoost + SHAP</span><span class="tag">A/B testing</span></div>
+<div class="links"><a href="https://olist-customer-retention-clv.streamlit.app">Live dashboard</a><a href="https://customer-churn-clv-api.onrender.com/docs">API</a><a href="https://github.com/Shravani187/customer-churn-clv-analytics">Code</a></div></div></article>
+
+<article class="proj"><img src="img/demand.jpg" alt="Demand forecasting dashboard with weekly units sold chart" loading="lazy" width="1280" height="769">
+<div class="body"><div class="eyebrow">Forecasting · Operations research · 2026</div><h3>Demand forecasting &amp; inventory optimisation</h3>
+<p>Weekly forecasts for 500 products of a real UK wholesaler (1M order lines), turned into stock decisions and replayed against real demand. The cost-optimal policy reaches 98% fill rate and cuts total cost by 19% against a rule of thumb.</p>
+<div class="tags"><span class="tag">Croston / TSB</span><span class="tag">Global XGBoost</span><span class="tag">Rolling backtest</span><span class="tag">Safety stock · newsvendor</span><span class="tag">FastAPI</span></div>
+<div class="links"><a href="https://retail-demand-inventory.streamlit.app">Live dashboard</a><a href="https://demand-forecasting-api-66gi.onrender.com/docs">API</a><a href="https://github.com/Shravani187/demand-forecasting-inventory-optimization">Code</a></div></div></article>
+
+<article class="proj"><img src="img/skin.jpg" alt="Skin lesion classifier recommending referral, with a 90% prediction set and probability bars" loading="lazy" width="1280" height="769">
+<div class="body"><div class="eyebrow">Deep learning · Uncertainty · 2026</div><h3>Skin lesion classifier that knows when it doesn't know</h3>
+<p>A 7-class dermoscopy classifier (HAM10000) with calibrated deep-ensemble probabilities, conformal prediction sets (91.5% coverage at a 90% target), referral of uncertain cases and out-of-distribution detection (AUROC 0.996). Research demo, not a medical device.</p>
+<div class="tags"><span class="tag">PyTorch → ONNX</span><span class="tag">Deep ensemble · MC dropout</span><span class="tag">Conformal prediction</span><span class="tag">OOD detection</span><span class="tag">Calibration</span></div>
+<div class="links"><a href="https://skin-lesion-uncertainty.streamlit.app">Live demo</a><a href="https://skin-lesion-uncertainty-api.onrender.com/docs">API</a><a href="https://github.com/Shravani187/medical-image-uncertainty">Code</a></div></div></article>
+</div>
+</section>
+
 <section id="work">
-<h2>Case studies</h2>
+<h2>UI/UX case studies</h2>
 <p class="sub">All three are personal, AI-assisted concept projects. Research is simulated and clearly labelled — no client work or real-world metrics are claimed.</p>
 <div class="projects">
 
@@ -115,7 +152,7 @@ footer{padding:40px 0 56px;color:var(--mut);font-size:14px;border-top:1px solid 
 <div class="grid2">
 <div class="card"><h3>Experience</h3><p><b>Frontend Developer and Designer</b> · Elights Lab, Mumbai · May–Sep 2024<br>Designed and developed the layout of a website used for online student education.</p></div>
 <div class="card"><h3>Education</h3><p><b>BE, Artificial Intelligence & Data Science</b> · Smt Indira Gandhi College of Engineering (University of Mumbai) · 2025–present<br><b>Diploma in Computer Engineering</b> · Vidyalankar Polytechnic · 2021–2025</p></div>
-<div class="card"><h3>Skills</h3><div class="skills"><span class="tag">UI/UX design</span><span class="tag">Figma</span><span class="tag">Wireframing</span><span class="tag">Interactive prototyping</span><span class="tag">Design systems</span><span class="tag">Responsive web</span><span class="tag">Mobile app design</span><span class="tag">SaaS dashboards</span><span class="tag">Accessibility</span><span class="tag">Typography</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span></div></div>
+<div class="card"><h3>Skills</h3><div class="skills"><span class="tag">UI/UX design</span><span class="tag">Figma</span><span class="tag">Wireframing</span><span class="tag">Interactive prototyping</span><span class="tag">Design systems</span><span class="tag">Responsive web</span><span class="tag">Mobile app design</span><span class="tag">SaaS dashboards</span><span class="tag">Accessibility</span><span class="tag">Typography</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Machine learning</span><span class="tag">PyTorch</span><span class="tag">scikit-learn · XGBoost</span><span class="tag">Statistics &amp; A/B testing</span><span class="tag">Time-series forecasting</span><span class="tag">LLMs · RAG · agents</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div></div>
 <div class="card"><h3>Languages & award</h3><p>English (fluent) · Hindi (native) · Marathi (native)<br>3rd Prize, Java Quiz Competition, Smt Indira Gandhi College, 2025</p></div>
 </div>
 <div class="card" style="margin-top:20px"><h3>UI/UX certificates (Udemy)</h3>
